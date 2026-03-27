@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.log
+*.db
+.DS_Store
+.idea/
+.vscode/
+config/proxies.txt
+config/user_agents.txt
+*.key
+*.pem
